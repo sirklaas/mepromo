@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ME Promo – Wat ben je?</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body class="page page-intake">
+    <main class="card intake-card">
+      <header class="page-header">
+        <p class="eyebrow">ME Promo</p>
+        <h1>Ontmasker je alter ego</h1>
+        <p class="lead">
+          Vul twee snelle vragen in, schuif de vijf sliders en wij bouwen jouw eigen
+          AI-stagepersonage.
+        </p>
+      </header>
+
+      <form id="intakeForm" class="stack-md" novalidate>
+        <div class="form-group">
+          <label for="watBenJe">Wat ben je?</label>
+          <input
+            type="text"
+            id="watBenJe"
+            name="watBenJe"
+            placeholder="DJ / Presentator / Magician …"
+            maxlength="80"
+            required
+          />
+          <small class="hint">Vertel ons je huidige vibe of rol.</small>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Wat wil je worden?</legend>
+          <div id="characterTypeOptions" class="option-grid"></div>
+        </fieldset>
+
+        <section class="form-group">
+          <header class="section-heading">
+            <p class="eyebrow">Persoonlijkheid</p>
+            <h2>De vijf sliders</h2>
+          </header>
+          <div id="sliderContainer" class="slider-stack"></div>
+        </section>
+
+        <button type="submit" class="btn btn-primary" id="sendButton">
+          Send
+        </button>
+      </form>
+
+      <p class="footnote">
+        Door te versturen ga je akkoord dat we jouw creatie tonen op het promo-scherm.
+      </p>
+    </main>
+
+    <script type="module" src="scripts/app.js"></script>
+  </body>
+</html>
